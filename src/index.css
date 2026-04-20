@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-brand: #F0F7FF;
+  --color-primary-brand: #0062FF;
+  --color-accent-brand: #00D1FF;
+  --color-surface-brand: #FFFFFF;
+  --color-text-brand: #1A2B48;
+  --color-text-light-brand: #6A7B95;
+  --color-border-brand: rgba(0, 98, 255, 0.1);
+  --shadow-brand: 0 10px 30px rgba(0, 98, 255, 0.08);
+}
